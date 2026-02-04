@@ -1,0 +1,23 @@
+
+> vibecheck@0.1.0 dev
+> next dev
+
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+
+✓ Starting...
+✓ Ready in 1108ms
+○ Compiling / ...
+ GET / 200 in 5.9s (compile: 5.1s, render: 797ms)
+ GET /movie/john-wick-4 200 in 2.7s (compile: 2.6s, render: 103ms)
+ GET / 200 in 43ms (compile: 5ms, render: 37ms)
+ GET /account 200 in 692ms (compile: 615ms, render: 77ms)
+✓ Compiled in 236ms
+ GET / 200 in 627ms (compile: 225ms, render: 401ms)
+ GET /movie/john-wick-4 200 in 209ms (compile: 143ms, render: 66ms)
+ GET / 200 in 86ms (compile: 5ms, render: 81ms)
+ GET /account 200 in 86ms (compile: 29ms, render: 57ms)
+ GET /watchlist 200 in 1389ms (compile: 1108ms, render: 280ms)
+ GET /vibe-check 200 in 781ms (compile: 622ms, render: 159ms)
+ GET /moods 200 in 721ms (compile: 623ms, render: 97ms)
